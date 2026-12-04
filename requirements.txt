@@ -1,0 +1,2 @@
+bleak>=1.0
+capstone>=5.0  # only for re/build_image.py and re/base_probe.py

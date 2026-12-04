@@ -1,0 +1,11 @@
+# Never commit these
+.venv/
+__pycache__/
+measurements.csv
+device-audit/
+firmware/
+*.fw
+*.bin
+*.apk
+*.apkm
+*.NOT-FLASHED
